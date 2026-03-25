@@ -7,18 +7,23 @@ module.exports = {
     theme: {
       extend: {
         keyframes: {
-          colorCycle: {
-            '0%':   {boxShadow: '0 0 35px #f5e6cc' }, // purple
-            '25%':  {boxShadow: '0 0 35px #ffffc5' }, // blue
-            '50%':  {boxShadow: '0 0 35px #adebb3' }, // cyan
-            '75%':  {boxShadow: '0 0 35px #560591' }, // red
-            '100%': {  boxShadow: '0 0 35px #999B9B' }, // back to purple
+          fadeInUp: {
+            '0%': { opacity: '0', transform: 'translateY(20px)'},
+            '100%': { opacity: '1', transform: 'translateY(0px)'}, 
           }
         },
-        animation: {
-          colorCycle: 'colorCycle 10s linear infinite',
-        }
+        fontFamily: {
+          heading: ['Syne', 'sans-serif'],
+          body: ['Manrope', 'sans-serif'],
+          bebas: ['"Bebas Neue"', 'sans-serif'],
+          playfair: ['"Playfair Display"', 'serif'],
+          inter: ['Inter', 'sans-serif'],
+        },
+        
       },
+      animation: {
+        fadeInUp: "fadeInUp 0.5s ease-out forwards"
+      }
     },
     plugins: [],
   }
