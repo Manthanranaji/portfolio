@@ -108,7 +108,7 @@ export default function Home() {
                 style={{ animationDelay: `${r * 3}ms` }}
                 className="opacity-0 animate-fadeInUp text-[#6B6B7B] font-body text-sm md:text-xl max-w-lg leading-relaxed mb-10"
               >
-                15-year-old Next.js + Tailwind freelancer. I build fast, modern websites — clean code, no CMS, no shortcuts.
+                Next.js + Tailwind freelancer. I build fast, modern websites — clean code, no shortcuts.
               </p>
 
               <div 
